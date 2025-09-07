@@ -1,5 +1,18 @@
-build/
-__pycache__/
-*.onnx
-ml_env/
+# build/
+# __pycache__/
+# *.onnx
+# ml_env/
 
+#Ignore build folder
+/build/
+
+#Ignore CMake cache files
+CMakeCache.txt
+CMakeFiles/
+
+#Ignore executables
+*.out
+*.o
+*.a
+*.so
+ai_ml_backend

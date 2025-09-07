@@ -1,0 +1,20 @@
+Start testing: Sep 06 15:56 IST
+----------------------------------------------------------
+1/1 Testing: simple_test
+1/1 Test: simple_test
+Command: "/home/sagnick/myGitRepo/cpp-ml-inference-platform/backend/build/test_main"
+Directory: /home/sagnick/myGitRepo/cpp-ml-inference-platform/backend/build
+"simple_test" start time: Sep 06 15:56 IST
+Output:
+----------------------------------------------------------
+Running simple test...
+All test passed ! 
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"simple_test" end time: Sep 06 15:57 IST
+"simple_test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Sep 06 15:57 IST
